@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sexsux.info · the honest review</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'cursive', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            transition: background-image 0.4s ease, background-color 0.4s;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            /* fallback while JS loads */
+            background-color: #f7e6d4;
+            background-image: radial-gradient(circle at 30% 40%, #ffd0b0 0%, #ffb6c1 100%);
+        }
+
+        /* background overlay for better text readability */
+        .overlay {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(3px);
+            border-radius: 60px 20px 60px 20px;
+            padding: 40px 30px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 25px 40px rgba(255, 20, 120, 0.3), 0 0 0 4px #ffc0cb, 0 0 0 8px #fff0f5;
+            border: 3px dashed #ff69b4;
+            transition: all 0.3s;
+        }
+
+        h1 {
+            font-size: 4rem;
+            text-align: center;
+            color: #b13b6b;
+            text-shadow: 5px 5px 0 #ffbcd6, 8px 8px 0 rgba(0,0,0,0.1);
+            letter-spacing: -1px;
+            word-break: break-word;
+            margin-bottom: 5px;
+            transform: rotate(-0.5deg);
+        }
+
+        .subhead {
+            text-align: center;
+            font-size: 2rem;
+            color: #7b3b5f;
+            background: #fffdf0;
+            display: inline-block;
+            padding: 10px 30px;
+            margin: 0 auto 30px;
+            border-radius: 100px;
+            border: 3px solid #ff87ab;
+            box-shadow: inset -2px -2px 0 #b03e5e, 0 10px 0 #aa4d6b;
+            font-weight: bold;
+            transform: rotate(1deg);
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .truth-badge {
+            background: #ffeb3b;
+            color: #a5235e;
+            font-size: 1.8rem;
+            font-weight: bold;
+            padding: 20px 25px;
+            border-radius: 80px 20px 80px 20px;
+            border: 6px dotted #ff3b6f;
+            box-shadow: 0 10px 0 #b13b6b, 0 0 0 5px #fcc1d6;
+            margin: 30px 0 20px;
+            text-align: center;
+            transform: rotate(-2deg);
+            transition: 0.3s;
+        }
+
+        .truth-badge:hover {
+            transform: rotate(2deg) scale(1.02);
+            background: #ff6f91;
+            color: #fffacd;
+            border-color: #fff;
+        }
+
+        .slogan-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin: 35px 0 20px;
+        }
+
+        .slogan-card {
+            background: #fff0f2;
+            border-radius: 40px 10px 40px 10px;
+            padding: 20px 18px;
+            flex: 1 1 180px;
+            border: 3px solid #f35f8c;
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #82003f;
+            box-shadow: 7px 7px 0 #ff9ebb;
+            transform: rotate(0.5deg);
+        }
+
+        .slogan-card:nth-child(2) {
+            transform: rotate(-1deg);
+            background: #e2f0d9;
+            border-color: #9d4e6b;
+        }
+
+        .slogan-card:nth-child(3) {
+            transform: rotate(1.5deg);
+            background: #fee3b8;
+        }
+
+        .button-area {
+            background: #fce4f0;
+            border-radius: 100px 20px 100px 20px;
+            padding: 25px 20px;
+            margin: 30px 0 15px;
+            border: 4px white solid;
+            outline: 4px solid #ff80a5;
+        }
+
+        .bg-label {
+            font-size: 1.7rem;
+            display: block;
+            margin-bottom: 15px;
+            color: #a13565;
+            font-weight: bold;
+            text-decoration: underline wavy #ffa5c3;
+        }
+
+        .bg-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+        }
+
+        .bg-btn {
+            background: #ffe4b1;
+            border: 4px solid #f7558c;
+            color: #611f40;
+            font-size: 1.5rem;
+            font-weight: bold;
+            padding: 15px 30px;
+            border-radius: 80px 10px 80px 10px;
+            cursor: pointer;
+            box-shadow: 0 9px 0 #b14265, 0 4px 12px rgba(0,0,0,0.2);
+            transition: 0.1s linear;
+            font-family: 'Comic Sans MS', cursive;
+            text-transform: uppercase;
+            flex: 1 0 auto;
+        }
+
+        .bg-btn:active {
+            transform: translateY(7px);
+            box-shadow: 0 2px 0 #b14265;
+        }
+
+        .fun-footer {
+            font-size: 1.5rem;
+            margin-top: 35px;
+            padding: 15px;
+            background: #ffd9e6;
+            border-radius: 90px 5px 90px 5px;
+            color: #5f2c46;
+            border: 3px solid #fc80a2;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .fun-footer span {
+            background: white;
+            padding: 5px 15px;
+            border-radius: 40px;
+            display: inline-block;
+            margin: 0 6px;
+        }
+
+        .silly-emoji {
+            font-size: 3rem;
+            line-height: 1;
+            filter: drop-shadow(2px 4px 4px #f785af);
+        }
+
+        marquee {
+            background: #ffffb3;
+            padding: 12px;
+            border-radius: 50px;
+            color: #b72e62;
+            font-size: 1.8rem;
+            border: 2px solid red;
+            margin: 10px 0;
+        }
+
+        /* responsive love */
+        @media (max-width: 550px) {
+            h1 { font-size: 3rem; }
+            .subhead { font-size: 1.4rem; }
+            .bg-btn { font-size: 1.2rem; padding: 12px 10px; }
+        }
+    </style>
+</head>
+<body id="mainBody">
+    <div class="overlay">
+        <h1>
+            <span class="silly-emoji">🍑</span> sexsux.info <span class="silly-emoji">🍆</span>
+        </h1>
+        <div style="text-align: center;">
+            <span class="subhead">since 2025 – finally the truth</span>
+        </div>
+
+        <!-- funny moving text -->
+        <marquee behavior="alternate" scrollamount="12">😱 WARNING: may cause uncontrollable laughter & bad decisions 😱</marquee>
+
+        <div class="truth-badge">
+            ⚡ OFFICIAL RATING: <span style="background:white; padding:0 15px; border-radius:30px;">💩 / 10</span> ⚡
+        </div>
+
+        <!-- three silly slogans -->
+        <div class="slogan-box">
+            <div class="slogan-card">🤷 worse than your ex's excuses</div>
+            <div class="slogan-card">🛑 0% satisfying, 100% regretti</div>
+            <div class="slogan-card">📉 like a scam call from a potato</div>
+        </div>
+
+        <!-- interactive background switcher (THE OPTION) -->
+        <div class="button-area">
+            <span class="bg-label">🌈 pick a background that reflects your pain 🌈</span>
+            <div class="bg-buttons">
+                <button class="bg-btn" data-bg="default">🍦 vanilla tears</button>
+                <button class="bg-btn" data-bg="1">🌋 spicy regret</button>
+                <button class="bg-btn" data-bg="2">🐍 awkward noodle</button>
+                <button class="bg-btn" data-bg="2">🥴 blurry mistakes</button>
+                <button class="bg-btn" data-bg="3">🦄 unicorn disaster</button>
+            </div>
+            <p style="font-size: 1.4rem; margin-top: 20px; color:#9e3e5f;">✨ click a button — the background changes (prove we have options!) ✨</p>
+        </div>
+
+        <!-- epic footer with claim -->
+        <div class="fun-footer">
+            <span>© 2025</span> sexsux.info industries — we don't fix anything, we just mock it. <span>🤪</span>
+        </div>
+        <div style="text-align: center; margin-top: 20px; font-size: 1.8rem; opacity: 0.8;">
+            ⬇️ you are already infected with honesty ⬇️
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const body = document.getElementById('mainBody');
+
+            // collection of funny background images (all free, fast, and suitable for jokes)
+            // using placeholder images with funny-related IDs (kitten, donut, abstract fail, etc.)
+            const backgrounds = {
+                'default': 'radial-gradient(circle at 30% 40%, #ffd0b0 0%, #ffb6c1 100%)',  // original fallback kept as gradient
+                '1': 'url("https://images.unsplash.com/photo-1517439286892-9da2c5931ef1?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZ1bm55JTIwZmFpbHxlbnwwfHwwfHx8MA%3D%3D")', // weird cat
+                '2': 'url("https://images.unsplash.com/photo-1574180045827-681f8a1a9622?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGZ1bm55JTIwY2xvd258ZW58MHx8MHx8fDA%3D")', // banana peel? no, a confused llama
+                '3': 'url("https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGZ1bm55JTIwZmFpbHxlbnwwfHwwfHx8MA%3D%3D")', // melting icecream (disaster)
+                '4': 'url("https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzh8fGZ1bm55JTIwc2V4JTIwdG95fGVufDB8fDB8fHww")', // blurry party parrot? actually disco ball (close enough)
+                '5': 'url("https://images.pexels.com/photos/5662857/pexels-photo-5662857.jpeg?w=800&auto=compress")' // overwhelmed man with many screens (failure)
+            };
+
+            // function to set background with fallback color
+            function setBackground(imageKey) {
+                let bgValue = backgrounds[imageKey] || backgrounds['default'];
+                // if it's a url, add overlay color behind it (so text is still readable because we have overlay div)
+                if (bgValue.startsWith('url')) {
+                    body.style.backgroundImage = bgValue;
+                    body.style.backgroundColor = '#f5b0c5'; // warm underpants
+                } else {
+                    // default gradient
+                    body.style.backgroundImage = bgValue;
+                }
+                // little bounce effect on body (for fun)
+                body.style.transition = 'background-image 0.3s ease, background-color 0.3s';
+            }
+
+            // attach event to all buttons (they have class 'bg-btn')
+            const buttons = document.querySelectorAll('.bg-btn');
+            buttons.forEach((btn, index) => {
+                btn.addEventListener('click', function(e) {
+                    const data = this.getAttribute('data-bg');
+                    // map each button to a unique background (cycling through our object)
+                    // we have 5 buttons, we map them to 1..5 keys but also keep 'default'
+                    let key = 'default';
+                    if (data === '1') key = '1';
+                    else if (data === '2') {
+                        // alternate between two different ones based on button text or index
+                        if (this.innerText.includes('noodle')) key = '2';
+                        else key = '4'; // blurry mistakes -> use key 4 (disco ball)
+                    }
+                    else if (data === '3') key = '3';
+                    else if (data === '2' && this.innerText.includes('mistakes')) key = '4'; // already covered
+                    else if (index === 3) key = '4'; // extra fallback
+                    else if (index === 4) key = '5'; // unicorn disaster -> key 5 (overwhelmed man)
+                    else key = '1'; // spicy regret as default for first button etc
+
+                    // but also use the data-bg attr creatively: some buttons have "data-bg=2" etc. Let's do mapping:
+                    // simpler: use the innerText to assign more chaotic backgrounds
+                    const text = this.innerText.toLowerCase();
+                    if (text.includes('vanilla')) key = 'default';
+                    else if (text.includes('spicy')) key = '1';
+                    else if (text.includes('noodle')) key = '2';
+                    else if (text.includes('mistakes')) key = '4';
+                    else if (text.includes('unicorn')) key = '5';
+                    else key = '3'; // fallback
+
+                    setBackground(key);
+
+                    // bonus: change button label to confuse user (extra fun)
+                    this.innerText = '✔️ applied ' + this.innerText.replace('🍦', '').replace('🌋', '').replace('🐍', '').replace('🥴', '').replace('🦄', '') + ' ✔️';
+                    setTimeout(() => {
+                        // restore original emoji (simplified, we don't store original, but just revert to base? We'll hardcode quick)
+                        const originalTexts = ['🍦 vanilla tears', '🌋 spicy regret', '🐍 awkward noodle', '🥴 blurry mistakes', '🦄 unicorn disaster'];
+                        buttons.forEach((b, idx) => {
+                            if (idx < originalTexts.length) b.innerText = originalTexts[idx];
+                        });
+                    }, 1000);
+                });
+            });
+
+            // set default background (gradient)
+            setBackground('default');
+
+            // extra gag: when user moves mouse a lot, change background randomly once? no, but we can add a surprise: after 10 seconds change to a random one
+            // that's even funnier
+            setTimeout(() => {
+                const randomIndex = Math.floor(Math.random() * 5) + 1; // 1 to 5
+                const keys = ['1','2','3','4','5'];
+                setBackground(keys[randomIndex-1]);
+                // also show a small alert but don't annoy – change a button text
+                const funMsg = document.createElement('div');
+                funMsg.style.position = 'fixed'; funMsg.style.bottom = '20px'; funMsg.style.right = '20px'; funMsg.style.backgroundColor = 'pink'; funMsg.style.padding = '10px'; funMsg.style.borderRadius = '40px'; funMsg.style.border = '3px solid red'; funMsg.style.fontSize = '1.3rem'; funMsg.style.zIndex = 9999; funMsg.innerText = '⏰ timed background: your life is a joke!';
+                document.body.appendChild(funMsg);
+                setTimeout(() => { funMsg.remove(); }, 4000);
+            }, 8000);
+        })();
+    </script>
+    <!-- additional inline joke for the "background option" guarantee -->
+    <div style="position: fixed; bottom: 5px; left: 5px; background: white; border-radius: 30px; padding: 5px 15px; border: 3px solid fuchsia; font-size: 1rem; opacity: 0.9;">
+        🖼️ background option ✓ (you just clicked it, didn't you?)
+    </div>
+</body>
+</html>
